@@ -6,6 +6,12 @@ A Katana tab that parses the katana file for image nodes, and allows the user to
 
 ![](img/ScreenShot1.PNG)
 
+
+
+https://github.com/user-attachments/assets/4922d1b8-052f-4086-8608-70160f0233b3
+
+
+
 ## Features
 
 - **Image Node Discovery** - Automatically finds all Arnold image nodes in the current Katana scene and displays them in a tree organized by directory
